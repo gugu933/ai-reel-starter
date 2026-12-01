@@ -1,0 +1,405 @@
+{
+ "title": "Jeg har kun filmet den",
+ "slug": "kun-filmet",
+ "status": "Example: the storyboard of the video \"Jeg har kun filmet den\"",
+ "date": "",
+ "lede": "One point: you only have to film yourself talking; AI does the script, the cut, the subtitles and the animations. The proof is the video itself: every screen in it shows a real step of how this exact video was made. For the owner who never gets video made because editing takes too long.",
+ "must_say": [
+  "Claude",
+  "kode",
+  "reel"
+ ],
+ "logos": {
+  "claude": "public/logos/claude.svg"
+ },
+ "setups": [
+  {
+   "id": "main_talkinghead",
+   "name": "Ved skrivebordet, tæt på",
+   "img": "main_talkinghead",
+   "framing": "Siddende i kontorstolen, tæt på, linsen i øjenhøjde. Hoved og skuldre fylder billedet. Hænderne må gerne komme op i bunden af billedet.",
+   "camera": "Kameraet på højkant på et lille stativ, på skrivebordet foran dig.",
+   "say": "Hele manuskriptet i ét stræk, også de linjer hvor du ikke er i billedet. Lyden herfra ligger under alle animationerne. Tag det gerne to gange.",
+   "scenes": [
+    1,
+    2,
+    10,
+    11,
+    16,
+    19,
+    21
+   ],
+   "place": "Samme sted hver gang, så videoerne ligner hinanden."
+  },
+  {
+   "id": "desktop_sideview",
+   "name": "Skrivebordet fra siden",
+   "img": "desktop_sideview",
+   "framing": "Kameraet på bordet til venstre for dig, hen over tastaturet mod skærmene. Du læner dig ind i højre side af billedet.",
+   "camera": "Kameraet på højkant på bordpladen.",
+   "say": "Kun linjen i scene 15. Tre takes. Peg gerne på skærmen, mens du siger den.",
+   "scenes": [
+    15
+   ],
+   "place": "Samme sted hver gang, så videoerne ligner hinanden."
+  }
+ ],
+ "need": [
+  "Tre ord skal siges højt: Claude, kode, reel.",
+  "Skærmene i videoen er tegnet efter de rigtige ting: beskeden med emnet, manuskriptet, storyboardet og filnavnene på tidligere videoer."
+ ],
+ "budget": "Ingen genererede billeder eller video. Alt er kode.",
+ "sound": "Ingen musik i filen; du lægger en lyd på i appen. Lydeffekterne står under hver scene.",
+ "sections": [
+  {
+   "name": "Hook",
+   "scenes": [
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "face",
+     "say": "Den her video har jeg ikke selv redigeret. Det har Claude.",
+     "move": "Face close-up",
+     "beats": [
+      "0.0 s: you, already talking. No title, no graphic: the claim is the picture.",
+      "On \"ikke\": a small push in.",
+      "On \"Det har Claude\": a second small push."
+     ],
+     "sound": "None.",
+     "source": "Setup main_talkinghead.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0'></div>"
+    },
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "face",
+     "say": "Jeg har faktisk kun filmet den.",
+     "move": "Punch-in",
+     "beats": [
+      "Hard punch-in on \"kun\".",
+      "Hold on your face to the end of the line."
+     ],
+     "sound": "Crisp mouse click on the punch-in.",
+     "source": "Setup main_talkinghead, same take, punched in.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0;--z:150%;--p:50% 38%'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Manuskriptet, redigeringen, underteksterne og alle animationerne,",
+     "move": "Pop row",
+     "beats": [
+      "Light leak from your face to a light grey screen.",
+      "Four tiles pop in, one on each word: a page of script text, a strip of video clips, a subtitle pill, a logo that is still moving.",
+      "Each tile keeps a small motion of its own: the text types, the clips slide, the pill swaps words."
+     ],
+     "sound": "Quick pop per tile.",
+     "source": "Code. The page shows the first line of this script.",
+     "frame": "<div class='bg grey'></div><div class='tile' style='left:90px;top:330px;width:430px;height:380px'>Manuskript</div><div class='tile' style='left:560px;top:330px;width:430px;height:380px'>Redigering</div><div class='tile' style='left:90px;top:750px;width:430px;height:380px'>Undertekster</div><div class='tile dark' style='left:560px;top:750px;width:430px;height:380px'>Animationer</div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "det har Claude lavet for mig.",
+     "move": "Circuit",
+     "beats": [
+      "Joined to scene 3, no cut: the background turns black and the four tiles shrink to the corners.",
+      "A line draws from each tile into the centre.",
+      "The Claude mark pops where the lines meet, and the wordmark wipes in under it."
+     ],
+     "sound": "Tiny bleep when the Claude mark lands.",
+     "source": "Code. Claude mark: official file in public/logos/, in its own brand colour.",
+     "frame": "<div class='bg black specks'></div><div class='tile' style='left:70px;top:250px;width:230px;height:150px;font-size:26px;padding:10px'>Manuskript</div><div class='tile' style='left:780px;top:250px;width:230px;height:150px;font-size:26px;padding:10px'>Redigering</div><div class='tile' style='left:70px;top:1050px;width:230px;height:150px;font-size:26px;padding:10px'>Undertekster</div><div class='tile' style='left:780px;top:1050px;width:230px;height:150px;font-size:26px;padding:10px'>Animationer</div><div style='position:absolute;left:300px;top:400px;width:480px;height:650px;border:4px solid #3a3d44;border-radius:40px'></div><div class='lg' style='--l:var(--logo-claude);color:#D97757;left:400px;top:560px;width:280px;height:280px'></div><div class='ttl' style='top:880px;font-size:110px'>Claude</div>"
+    }
+   ]
+  },
+  {
+   "name": "Før jeg filmer",
+   "scenes": [
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Jeg starter med bare at skrive hvad jeg gerne vil lave en video om.",
+     "move": "Typed prompt",
+     "beats": [
+      "A dark Claude Code window pops in on light grey.",
+      "Your real message is typed at about 55 characters a second; the border glows orange.",
+      "Enter: the window flashes once."
+     ],
+     "sound": "Natural typing while the message is typed.",
+     "source": "Code. The text is the real first message, word for word.",
+     "frame": "<div class='bg grey'></div><div class='card dark glow' style='left:80px;top:470px;width:920px;height:520px;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:36px'><span class='mono' style='font-size:34px;opacity:.55'>Claude Code</span><span class='mono' style='font-size:46px;line-height:1.35'>&gt; The first topic should be the making of the reel using AI<span style='color:#E65416'>|</span></span></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Så skriver Claude et manuskript, baseret på hvordan jeg plejer at snakke normalt.",
+     "move": "Title over a screen",
+     "beats": [
+      "A document window rises on a soft pastel background.",
+      "The title lands, then the lines of this script type in, one after another.",
+      "On \"plejer at snakke\": the words \"faktisk\" and \"sgu\" light up orange in the text."
+     ],
+     "sound": "Natural typing.",
+     "source": "Code. The document is this script.",
+     "frame": "<div class='bg pastel'></div><div class='card light shot' style='left:90px;top:300px;width:900px;height:900px;gap:30px'><span style='font:700 52px Inter,sans-serif;color:#111'>Jeg har kun filmet den</span><span style='font:500 40px/1.45 Inter,sans-serif;color:#33373f'>Den her video har jeg ikke selv redigeret. Det har Claude. Jeg har <b style='color:#E65416'>faktisk</b> kun filmet den.</span><span style='font:500 40px/1.45 Inter,sans-serif;color:#33373f'>Men det virkede <b style='color:#E65416'>sgu</b> ikke fra dag ét.<span style='color:#E65416'>|</span></span></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Og så planlægger den hele videoen, scene for scene,",
+     "move": "Pop row",
+     "beats": [
+      "Black screen. Small upright frames pop in as a grid, 0.1 s apart, numbered 01 to 08.",
+      "Each one is a real still from this storyboard.",
+      "The whole grid drifts slowly."
+     ],
+     "sound": "Quick pop per frame.",
+     "source": "Code. The frames are the stills from this page.",
+     "frame": "<div class='bg black specks'></div><div style='position:absolute;left:90px;top:330px;width:200px;height:356px;border-radius:18px;background:#7d4a8e'></div><div style='position:absolute;left:323px;top:330px;width:200px;height:356px;border-radius:18px;background:#ececea'></div><div style='position:absolute;left:556px;top:330px;width:200px;height:356px;border-radius:18px;background:#111;border:3px solid #3a3d44;box-sizing:border-box'></div><div style='position:absolute;left:789px;top:330px;width:200px;height:356px;border-radius:18px;background:#ececea'></div><div style='position:absolute;left:90px;top:730px;width:200px;height:356px;border-radius:18px;background:#e9e6f1'></div><div style='position:absolute;left:323px;top:730px;width:200px;height:356px;border-radius:18px;background:#111;border:3px solid #3a3d44;box-sizing:border-box'></div><div style='position:absolute;left:556px;top:730px;width:200px;height:356px;border-radius:18px;background:#fff'></div><div style='position:absolute;left:789px;top:730px;width:200px;height:356px;border-radius:18px;background:#E65416'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "så jeg kan se den, før jeg har filmet noget som helst.",
+     "move": "Pull-back reversed (push into the grid)",
+     "beats": [
+      "Joined to scene 7, no cut: the camera pushes into one frame of the grid until it fills most of the screen.",
+      "Inside it the animation plays: the Claude mark from scene 4 pops and its lines draw.",
+      "A play bar under the frame runs."
+     ],
+     "sound": "Swaying whoosh on the push.",
+     "source": "Code. The frame that plays is scene 4 of this video.",
+     "frame": "<div class='bg black specks'></div><div style='position:absolute;left:250px;top:240px;width:580px;height:1000px;border-radius:40px;background:#000;box-shadow:0 0 0 5px #E65416,0 0 80px rgba(230,84,22,.45)'></div><div class='lg' style='--l:var(--logo-claude);color:#D97757;left:440px;top:560px;width:200px;height:200px'></div><div style='position:absolute;left:250px;top:1262px;width:580px;height:10px;border-radius:5px;background:#33373f'></div><div style='position:absolute;left:250px;top:1262px;width:230px;height:10px;border-radius:5px;background:#E65416'></div><div style='position:absolute;left:40px;top:330px;width:170px;height:300px;border-radius:18px;background:#ececea;opacity:.35'></div><div style='position:absolute;left:870px;top:330px;width:170px;height:300px;border-radius:18px;background:#fff;opacity:.35'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Jeg siger bare, hvad der skal laves om, hvis der er noget jeg synes skal fjernes eller skal med.",
+     "move": "Typed prompt + flip",
+     "beats": [
+      "Light grey screen. Three storyboard frames; the middle one is marked 07.",
+      "Your note is typed into a chat box under them, and frame 07 flips over to a new version with something moving in it.",
+      "On \"fjernes\": the frame on the left is struck out and drops away.",
+      "On \"skal med\": a new frame pops in on the right, in orange."
+     ],
+     "sound": "Natural typing, then a fast flick when the frame flips.",
+     "source": "Code. The note is a real one from an earlier video. Runs 5.4 s, but the picture changes three times inside it.",
+     "frame": "<div class='bg grey'></div><div style='position:absolute;left:390px;top:260px;width:300px;height:534px;border-radius:26px;background:#111'></div><div style='position:absolute;left:420px;top:285px;font:700 34px \"JetBrains Mono\",monospace;color:#E65416'>07</div><div class='card light glow' style='left:100px;top:900px;width:880px;height:190px;justify-content:flex-start'><span style='font:500 50px Inter,sans-serif;color:#111'>Scene 7 is not animated?<span style='color:#E65416'>|</span></span></div>"
+    }
+   ]
+  },
+  {
+   "name": "Jeg filmer",
+   "scenes": [
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "face",
+     "say": "Og først der finder jeg kameraet frem,",
+     "move": "Face close-up",
+     "beats": [
+      "Light leak back to your face.",
+      "Slow push in through the line."
+     ],
+     "sound": "Camera shutter click on the cut to you.",
+     "source": "Setup main_talkinghead.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0'></div>"
+    },
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "face",
+     "say": "og snakker det hele igennem en gang.",
+     "move": "Punch-in",
+     "beats": [
+      "Punch-in on \"en gang\".",
+      "A small red REC dot and a running timer sit in the top corner, on the wall above your head."
+     ],
+     "sound": "Soft mouse click on the punch-in.",
+     "source": "Setup main_talkinghead, same take. REC dot in code.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0;--z:140%;--p:50% 36%'></div><div style='position:absolute;left:70px;top:110px;display:flex;align-items:center;gap:18px;font:700 44px \"JetBrains Mono\",monospace;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)'><i style='width:30px;height:30px;border-radius:50%;background:#e02424;display:block'></i>REC 00:53</div>"
+    }
+   ]
+  },
+  {
+   "name": "Den klipper",
+   "scenes": [
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Så lytter den optagelserne igennem og klipper mine fejl ud.",
+     "move": "Node canvas (word strip)",
+     "beats": [
+      "Light leak to black. A sound wave draws across the screen; over it your words land as chips, in the order you said them.",
+      "The mistakes turn to dashed outlines: \"øh\", \"nej, vent\".",
+      "They drop out and the remaining words slide together into one clean line."
+     ],
+     "sound": "Pops as the words land, fast flick when the mistakes drop.",
+     "source": "Code. This is how the cut really works: a word-by-word transcript, and the words to drop are removed.",
+     "frame": "<div class='bg black specks'></div><div class='chip' style='left:90px;top:440px'>Den</div><div class='chip' style='left:262px;top:440px'>her</div><div class='chip' style='left:420px;top:440px'>video</div><div class='chip ghost' style='left:640px;top:436px'>øh</div><div class='chip' style='left:90px;top:580px'>har</div><div class='chip' style='left:252px;top:580px'>jeg</div><div class='chip ghost' style='left:410px;top:576px'>nej, vent</div><div class='chip' style='left:90px;top:720px'>ikke</div><div class='chip' style='left:270px;top:720px'>selv</div><div class='chip' style='left:440px;top:720px'>redigeret</div><div style='position:absolute;left:90px;top:920px;width:900px;height:200px;background:repeating-linear-gradient(90deg,#E65416 0 6px,transparent 6px 16px);-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 30%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 30%,transparent 100%)'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "none",
+     "say": "Den sætter undertekster på, ord for ord.",
+     "move": "Hard-cut sets",
+     "beats": [
+      "Joined to scene 12: the clean line of words stays, the wave moves down.",
+      "A play head runs along the words; the grey subtitle pill in the middle of the screen swaps to each group as the play head reaches it.",
+      "No normal subtitle in this scene: the big pill is the subtitle."
+     ],
+     "sound": "None; the swaps are silent, as in the real subtitles.",
+     "source": "Code. The pill is the video's own subtitle style, enlarged.",
+     "frame": "<div class='bg black specks'></div><div class='chip' style='left:90px;top:330px;font-size:34px;padding:18px 24px'>Den</div><div class='chip' style='left:210px;top:330px;font-size:34px;padding:18px 24px'>sætter</div><div class='chip inv' style='left:375px;top:330px;font-size:34px;padding:18px 24px;box-shadow:0 0 0 4px #E65416'>ord for ord</div><div class='sub' style='top:720px;transform:scale(1.7)'><span>ord for ord</span></div><div style='position:absolute;left:90px;top:1080px;width:900px;height:160px;background:repeating-linear-gradient(90deg,#5d626b 0 6px,transparent 6px 16px);-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 30%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 30%,transparent 100%)'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Og animationerne, dem skriver den faktisk som kode.",
+     "move": "Typed prompt + pop",
+     "beats": [
+      "A code editor window pops in on black, with a real file name in its tab.",
+      "Three lines of code are typed.",
+      "As the last line finishes, the Claude mark under the window pops in with exactly the bounce the code describes."
+     ],
+     "sound": "Natural typing, then a tiny bleep when the mark pops.",
+     "source": "Code. The lines are the real code behind the pop in scene 4.",
+     "frame": "<div class='bg black specks'></div><div class='card dark shot' style='left:70px;top:250px;width:940px;height:560px;gap:26px'><span class='mono' style='font-size:30px;opacity:.55'>src/clean/kun-filmet.tsx</span><span class='mono' style='font-size:36px;line-height:1.5'><span style='color:#c792ea'>const</span> s = spring({frame, fps,<br>&nbsp;&nbsp;config: {damping: <span style='color:#E65416'>12</span>, stiffness: <span style='color:#E65416'>220</span>}});<br>&lt;Logo src=<span style='color:#9ece6a'>\"claude.svg\"</span> scale={s} /&gt;<span style='color:#E65416'>|</span></span></div><div class='lg' style='--l:var(--logo-claude);color:#D97757;left:420px;top:900px;width:240px;height:240px'></div>"
+    },
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "desktop_sideview",
+     "sub": "face",
+     "say": "Jeg har ikke åbnet et eneste videoredigeringsprogram.",
+     "move": "Hard cut to the desk",
+     "beats": [
+      "Hard cut to your desk from the side: you, the screens, the keyboard.",
+      "You point at the screen while you say it.",
+      "Slow push in."
+     ],
+     "sound": "Camera shutter click on the cut.",
+     "source": "Setup desktop_sideview. The only line filmed here.",
+     "frame": "<div class='face' style='--im:var(--img-desktop_sideview);top:0'></div>"
+    }
+   ]
+  },
+  {
+   "name": "Det ærlige",
+   "scenes": [
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "face",
+     "say": "Men det virkede sgu ikke fra dag ét.",
+     "move": "Punch-in",
+     "beats": [
+      "Back to your face, close.",
+      "Punch-in on \"sgu\"."
+     ],
+     "sound": "Crisp mouse click on the punch-in.",
+     "source": "Setup main_talkinghead.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0;--z:150%;--p:50% 38%'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "Jeg har brugt et par uger på at lære den lige præcis hvad min stil er.",
+     "move": "Windows file window",
+     "beats": [
+      "Light leak to light grey. A Windows file window pops in, empty.",
+      "Your earlier versions drop into it one by one, with their real names and dates: v1, v2, v3, v4.",
+      "The last file lands and is selected in blue."
+     ],
+     "sound": "Quick pop per file.",
+     "source": "Code, Windows look. The file names and dates are the real ones from your out folder.",
+     "frame": "<div class='bg grey'></div><div class='card light shot' style='left:80px;top:320px;width:920px;height:780px;gap:0;padding:0;overflow:hidden;border-radius:20px;font-family:\"Segoe UI\",sans-serif'><div style='width:100%;box-sizing:border-box;padding:26px 36px;font:600 34px \"Segoe UI\",sans-serif;color:#111;border-bottom:2px solid #e3e5e8'>video-machine › out</div><div style='width:100%;box-sizing:border-box;padding:26px 36px;font:400 36px \"Segoe UI\",sans-serif;color:#111;display:flex;justify-content:space-between'><span>short_v4.mp4</span><span style='color:#7a808a'>11-11-2026</span></div><div style='width:100%;box-sizing:border-box;padding:26px 36px;font:400 36px \"Segoe UI\",sans-serif;color:#111;display:flex;justify-content:space-between'><span>mit-setup_v1.mp4</span><span style='color:#7a808a'>19-11-2026</span></div><div style='width:100%;box-sizing:border-box;padding:26px 36px;font:400 36px \"Segoe UI\",sans-serif;color:#111;display:flex;justify-content:space-between'><span>mit-setup_v2.mp4</span><span style='color:#7a808a'>19-11-2026</span></div><div style='width:100%;box-sizing:border-box;padding:26px 36px;font:400 36px \"Segoe UI\",sans-serif;color:#111;display:flex;justify-content:space-between'><span>mit-setup_v3.mp4</span><span style='color:#7a808a'>19-11-2026</span></div><div style='width:100%;box-sizing:border-box;padding:26px 36px;font:400 36px \"Segoe UI\",sans-serif;color:#111;display:flex;justify-content:space-between;background:#cce4f7'><span>kun-filmet_v1.mp4</span><span style='color:#52555A'>i dag</span></div></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "none",
+     "say": "Men nu skal jeg basically bare filme.",
+     "move": "Big-word card",
+     "beats": [
+      "The one highlighted moment of the video. Reverse whoosh into a white card.",
+      "BARE types on, then FILME in orange.",
+      "No subtitle: the big words are the subtitle. Off screen within 4 seconds."
+     ],
+     "sound": "Rapid typing while the words appear.",
+     "source": "Code. Big Shoulders Display 900 on white.",
+     "frame": "<div class='bg white'></div><div class='bigw' style='top:700px;color:#111'>BARE</div><div class='bigw' style='top:960px;color:#E65416'>FILME</div>"
+    }
+   ]
+  },
+  {
+   "name": "Luk",
+   "scenes": [
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "face",
+     "say": "Så hvis du aldrig får lavet video, fordi du ikke har tid til at redigere,",
+     "move": "Face close-up",
+     "beats": [
+      "Light leak back to your face.",
+      "Slow push in through the whole line.",
+      "Small punch-in on \"tid til at redigere\"."
+     ],
+     "sound": "Soft mouse click on the punch-in.",
+     "source": "Setup main_talkinghead.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0'></div>"
+    },
+    {
+     "lay": "full",
+     "method": "code",
+     "sub": "full",
+     "say": "så har jeg skrevet hele mit setup ned, trin for trin.",
+     "move": "Title over a screen",
+     "beats": [
+      "A document window rises on the pastel background, with the guide's title.",
+      "Five steps tick in one after another: Emne, Manuskript, Storyboard, Film, Redigering.",
+      "The orange check marks draw themselves."
+     ],
+     "sound": "Bright ding on the last check mark only.",
+     "source": "Code. The guide itself is written before you post.",
+     "frame": "<div class='bg pastel'></div><div class='card light shot' style='left:110px;top:280px;width:860px;height:920px;gap:34px'><span style='font:700 54px/1.15 Inter,sans-serif;color:#111'>Sådan laver jeg mine videoer med AI</span><span style='font:500 46px Inter,sans-serif;color:#33373f'><b style='color:#E65416'>✓</b>&nbsp; 1. Emne</span><span style='font:500 46px Inter,sans-serif;color:#33373f'><b style='color:#E65416'>✓</b>&nbsp; 2. Manuskript</span><span style='font:500 46px Inter,sans-serif;color:#33373f'><b style='color:#E65416'>✓</b>&nbsp; 3. Storyboard</span><span style='font:500 46px Inter,sans-serif;color:#33373f'><b style='color:#E65416'>✓</b>&nbsp; 4. Film</span><span style='font:500 46px Inter,sans-serif;color:#9aa0a8'>5. Redigering</span></div>"
+    },
+    {
+     "lay": "face",
+     "method": "cam",
+     "setup": "main_talkinghead",
+     "sub": "none",
+     "say": "Skriv \"reel\" i kommentaren, så sender jeg det til dig.",
+     "move": "Face close-up + emphasis word",
+     "beats": [
+      "Back to your face on \"Skriv\".",
+      "A comment field on the wall above your head types the word.",
+      "The word \"reel\" lands big and in quotes at chest height. Hold to the end."
+     ],
+     "sound": "Natural typing in the comment field.",
+     "source": "Setup main_talkinghead.",
+     "frame": "<div class='face' style='--im:var(--img-main_talkinghead);top:0'></div><div class='card light' style='left:140px;top:120px;width:800px;height:130px;justify-content:flex-start;gap:24px'><span style='font:500 40px Inter,sans-serif;color:#9aa0a8'>Kommentar</span><span style='font:700 48px Inter,sans-serif;color:#111'>reel<span style='color:#E65416'>|</span></span></div><div style='position:absolute;left:0;right:0;top:1380px;text-align:center;font:italic 400 230px \"DM Serif Display\",Georgia,serif;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.6)'>“reel”</div>"
+    }
+   ]
+  }
+ ]
+}

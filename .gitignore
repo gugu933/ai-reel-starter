@@ -1,0 +1,29 @@
+# secrets
+.env
+
+# dependencies
+node_modules/
+
+# your footage and everything made from it
+footage/*
+!footage/.gitkeep
+out/*
+!out/.gitkeep
+work/*/*.mp4
+work/*/*.m4a
+work/*/*.jpg
+work/*/*.png
+work/*/board/
+work/*/transcript.json
+work/*/words.json
+work/*/words_cut.json
+work/*/segments.json
+work/*/filter*.txt
+work/*/storyboard.html
+work/*/script.md
+public/*/cut.mp4
+public/*/voice.m4a
+
+# sound effects and transition clips: usually licensed, so they stay on your machine
+public/sfx/
+public/leaks/
