@@ -64,3 +64,7 @@ Første linje bygger siden `work/kun-filmet/storyboard.html`. Anden linje laver 
 - **Scriptet til at skrive ned er sat til dansk.** Skift sprog med `--lang en`.
 - **Lydeffekter og overgange er slået fra.** Læg dine egne i `public/sfx/` og `public/leaks/`, og slå dem til i `src/clean/kun-filmet.tsx`.
 - **Eksemplet kan ikke samles til den færdige video**, fordi optagelsen ikke er med. De enkelte animationer kan.
+
+## Licens
+
+MIT. Brug det, som du vil. Claude-logoet tilhører Anthropic og er kun med som eksempel.
